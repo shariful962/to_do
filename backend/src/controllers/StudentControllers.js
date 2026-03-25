@@ -1,4 +1,3 @@
-import { useParams } from "react-router";
 import Student from "../models/Students.js";
 
 // get students
